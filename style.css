@@ -1,0 +1,114 @@
+body {
+    padding: 0px;
+    margin: 0px;
+}
+.container_cabecario {
+    display: flex;
+    align-items: center;
+    box-shadow: 1px 2px 3px gray;
+    padding: 10px 7% 10px 7%;
+    color: #4976DF;
+}
+.container_cabecario .tema {
+    flex:50%;
+    display: flex;
+    color: #D2419E;
+    
+}
+a {
+    text-decoration: none
+}
+.container_cabecario .filhos a:hover{
+    border-bottom: 1px solid  #D2419E;
+    color: #D2419E;
+
+}
+.container_cabecario .filhos {
+    flex:50%;
+    display: flex;
+    gap: 5px;
+    justify-content:space-between;
+}
+
+.container_corpo {
+    display: flex;
+    padding: 10px 7% 10px 7%;
+    align-items: center
+}
+.container_corpo .conteudo {
+    flex:50%;
+    display: flex;
+    flex-direction: column;
+    color:#1F2060;
+
+}
+.container_corpo .conteudo .tema h2 {
+    font-size: 200%;
+    margin: 1%;
+   
+}
+
+.container_corpo .imagem {
+    flex:50%;
+}
+.botao {
+    display: flex;
+    width: 50%;
+    gap: 5%;
+}
+.botao button {
+    width: 50%;
+    color: white;
+    padding: 2%;
+    border-color: white;
+    background: #1F2060;
+    border-radius: 8px;
+}
+
+.container_cards{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 7% 10px 7%;
+
+}
+.container_cards .cards {
+    display: flex;
+    gap:5%;
+}
+
+.container_cards .cards .card1 {
+    box-shadow: 1px 1px 14px gray ;
+    padding: 5px 20px 5px 20px;
+    border-radius: 7px;
+}
+.container_cards .cards .card1 p{
+    text-align: justify;
+}
+.container_rodape {
+    background: #1F2060 ;
+    margin: 0px;
+    border-top: 2px solid #D2419E;
+    padding: 10px 7% 10px 7%;
+    display: flex;
+    flex-direction: column;
+}
+.container_rodape .fim {
+    text-align: center;
+    padding: 3%;
+}
+.container_rodape .conteudo{
+    display: flex;
+    justify-content: space-between
+}
+.container_rodape p {
+    margin: 0px;
+}
+.container_rodape h2{
+    margin: 0px;
+}
+
+.container_rodape .conteudo h2,p{
+    padding: 4% 0px 4% 0px;
+}
